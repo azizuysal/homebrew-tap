@@ -1,9 +1,9 @@
 class Simtool < Formula
-  desc "Terminal UI for iOS Simulator management"
+  desc "Browse iOS simulators and Android emulators, apps, and files"
   homepage "https://github.com/azizuysal/simtool"
-  url "https://github.com/azizuysal/simtool/releases/download/v1.2.1/simtool_1.2.1_source.tar.gz"
-  version "1.2.1"
-  sha256 "e11198c2d6b0c0adb91876d47ba34c3bfcb1c878852bb46f4423a14a5eaa3e08"
+  url "https://github.com/azizuysal/simtool/releases/download/v1.3.0/simtool_1.3.0_source.tar.gz"
+  version "1.3.0"
+  sha256 "85093575dc7fceb2af22bec541d3a9009d22c949b730dcb72956a586b057b661"
   license "MIT"
 
   depends_on "go" => :build
