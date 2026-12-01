@@ -1,9 +1,9 @@
 class Simtool < Formula
   desc "Browse iOS simulators and Android emulators, apps, and files"
   homepage "https://github.com/azizuysal/simtool"
-  url "https://github.com/azizuysal/simtool/releases/download/v1.3.1/simtool_1.3.1_source.tar.gz"
-  version "1.3.1"
-  sha256 "0ea30f3f4683bfbb95db7148feae0006f759938f93668a98d0ba16de17051283"
+  url "https://github.com/azizuysal/simtool/releases/download/v1.3.2/simtool_1.3.2_source.tar.gz"
+  version "1.3.2"
+  sha256 "b46c124c96e0ca94a4c74043d64d8ca65affeb1f74d18e17ae6cd4a8fa654868"
   license "MIT"
 
   depends_on "go" => :build
